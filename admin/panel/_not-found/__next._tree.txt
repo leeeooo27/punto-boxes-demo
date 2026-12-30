@@ -1,0 +1,6 @@
+:HL["/punto-boxes-demo/admin/panel/_next/static/chunks/021b0hefk4onr.css","style"]
+:HL["/punto-boxes-demo/admin/panel/_next/static/chunks/0qnl19j_p16in.css","style"]
+:HL["/punto-boxes-demo/admin/panel/_next/static/chunks/1at8ntdx5u_nl.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"KQgA_JvEdI9GrlvIB6S73","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
