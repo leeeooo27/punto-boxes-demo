@@ -1,0 +1,6 @@
+:HL["/punto-boxes-demo/_next/static/chunks/3rdztawg87jus.css","style"]
+:HC["/",""]
+:HL["/punto-boxes-demo/_next/static/chunks/1vkvavxwx7y6i.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"terminos","h":64,"c":"$Q2"}]]
+0:{"b":"m_zYfv466REHz48N2jvQm","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
