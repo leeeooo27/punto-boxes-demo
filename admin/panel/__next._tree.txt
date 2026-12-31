@@ -2,4 +2,4 @@
 :HL["/punto-boxes-demo/admin/panel/_next/static/chunks/3r0avmmtj_5af.css","style"]
 :HL["/punto-boxes-demo/admin/panel/_next/static/chunks/43ps8slx5kkmz.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"NJAgBPCXosTKxAEKrRu_T","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"N9BMX_y1RHpTLC3Wy1Z7r","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

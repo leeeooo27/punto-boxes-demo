@@ -1,6 +1,6 @@
 :HL["/punto-boxes-demo/_next/static/chunks/3rdztawg87jus.css","style"]
 :HC["/",""]
-:HL["/punto-boxes-demo/_next/static/chunks/1b0f-4_thh_ns.css","style"]
+:HL["/punto-boxes-demo/_next/static/chunks/0rq40z7k7vkgx.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"privacidad","h":64,"c":"$Q2"}]]
-0:{"b":"9VKA7EQ5RYTjpqZZhQeta","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"5NGsnGL7fSwBnOJLj3tnW","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
