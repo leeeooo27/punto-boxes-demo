@@ -1,7 +1,7 @@
 :HL["/punto-boxes-demo/_next/static/chunks/3rdztawg87jus.css","style"]
 :HC["/",""]
-:HL["/punto-boxes-demo/_next/static/chunks/1-0vv11eh67ea.css","style"]
+:HL["/punto-boxes-demo/_next/static/chunks/16w_1453cp-g7.css","style"]
 :HL["/punto-boxes-demo/img/salon-bolas.jpg","image",{"fetchPriority":"high"}]
 :HL["/punto-boxes-demo/img/tiro.jpg","image"]
-1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"DXwf1UbfA9rWvfQNz1Tyr","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"xrbUhwsVMfK52ayrLqPEs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
