@@ -1,6 +1,6 @@
 :HL["/punto-boxes-demo/admin/panel/_next/static/chunks/021b0hefk4onr.css","style"]
-:HL["/punto-boxes-demo/admin/panel/_next/static/chunks/0qnl19j_p16in.css","style"]
-:HL["/punto-boxes-demo/admin/panel/_next/static/chunks/1at8ntdx5u_nl.css","style"]
+:HL["/punto-boxes-demo/admin/panel/_next/static/chunks/3r0avmmtj_5af.css","style"]
+:HL["/punto-boxes-demo/admin/panel/_next/static/chunks/3--0f206gml4w.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"gFUYyCo-ovi-ps3OVL7Gv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-W699fmvcWkmpOuD2V6gl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
